@@ -2,7 +2,7 @@
 
 A dependency-free Node.js example that sends a synthetic serial sensor fixture and a streamed input through the same byte framer and parser.
 
-Companion to [Building a Replayable Telemetry Pipeline for Embedded Systems](https://badassdave.com/posts/replayable-telemetry-pipeline/), a forthcoming Engineering Field Notes post on badassdave.
+Companion to [Replay Serial Telemetry in Node.js: A Shared Parser](https://badassdave.com/posts/replayable-telemetry-pipeline/), an Engineering Field Notes post on badassdave.
 
 ## Run the example
 
