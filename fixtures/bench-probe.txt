@@ -1,0 +1,6 @@
+ENV1,1,21.5
+ENV1,2,
+ENV1,3,999
+corrupted
+ENV1,4,19
+ENV1,5,2
